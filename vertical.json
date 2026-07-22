@@ -1,0 +1,22 @@
+{
+  "slug": "canon",
+  "name": "CANON",
+  "repo": "agi-canon",
+  "domain": "canon.actualgeneralintelligence.com",
+  "filter": "scripture",
+  "types": [
+    "scripture"
+  ],
+  "sources": [
+    "scripture"
+  ],
+  "tagline": "Interrogate Scripture by meaning.",
+  "placeholder": "Ask the question beneath the words.",
+  "examples": [
+    "what does Scripture say about leadership becoming domination",
+    "passages about being known before being understood",
+    "the difference between judgment and discernment"
+  ],
+  "accent": "#efe3b9",
+  "renderer": "canon-passage-v1"
+}

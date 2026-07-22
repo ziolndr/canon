@@ -1,0 +1,9 @@
+{
+  "name": "agi-canon",
+  "private": false,
+  "version": "1.0.0",
+  "description": "Interrogate Scripture by meaning.",
+  "scripts": {
+    "dev": "python3 server.py --port 8818"
+  }
+}
