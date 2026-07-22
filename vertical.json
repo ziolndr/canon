@@ -18,5 +18,7 @@
     "the difference between judgment and discernment"
   ],
   "accent": "#efe3b9",
-  "renderer": "canon-passage-v1"
+  "renderer": "canon-passage-v1",
+  "mode": "passthrough",
+  "field_dir": "/Users/joeltroutii/ARBITER_VERTICAL_FIELDS/canon"
 }

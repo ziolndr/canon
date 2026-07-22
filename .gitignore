@@ -1,4 +1,10 @@
-.DS_Store
+.vercel/
+field/live_index/
+field/shards/
+field/pending/
+*.f32
+*.sqlite3
+*.sqlite3-shm
+*.sqlite3-wal
 *.log
-*.pid
-__pycache__/
+.DS_Store
